@@ -1,8 +1,33 @@
-# parse-css
+<table>
+  <tr>
+    <td valign="middle">
+      <img src="docs/assets/parse-css-avatar.png" width="75" alt="parse-css mark" />
+    </td>
+    <td valign="middle">
+      <h1>parse-css</h1>
+      <a href="#development"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/parse-css/"><img src="https://img.shields.io/pypi/v/parse-css" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python | 3.14+" /></a>
+    </td>
+  </tr>
+</table>
 
 `parse-css` is a bounded, dependency-free Python parser for a documented subset
 of CSS stylesheets. It preserves the exact input text and reports source spans
 using half-open Unicode code-point offsets.
+
+## Quickstart
+
+```sh
+python -m pip install parse-css
+```
+
+In an existing [evok](https://github.com/wispsy/evok) project:
+
+```sh
+ev add parse-css
+ev install
+```
 
 ```python
 from parse_css import AtRule, ParseOptions, StyleRule, parse
@@ -73,4 +98,4 @@ Publishing.
 
 ## License
 
-MIT. See the `LICENSE` file.
+[MIT](LICENSE).
