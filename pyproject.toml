@@ -1,0 +1,33 @@
+[project]
+name = "parse-css"
+version = "0.1.0"
+description = "Bounded, source-preserving CSS parsing for Python"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "wispsy" }]
+dependencies = []
+keywords = ["css", "stylesheet", "parser", "syntax-tree", "source-spans"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Repository = "https://github.com/wispsy/parse-css"
+Issues = "https://github.com/wispsy/parse-css/issues"
+
+[dependency-groups]
+native = ["peaches==0.7.0"]
+
+[build-system]
+requires = ["evok-build==0.2.0"]
+build-backend = "evok_build.backend"
+
+[tool.evok-build]
+source-include = ["tests/**", "docs/**", "scripts/**", "LICENSE", "README.md"]
+
+[tool.evok.workspace]
+members = []
